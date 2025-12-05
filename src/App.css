@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+.text-green{
+color: #26a013;
+}
+.btn-green{
+background-color: #23BE0A;
+}
+a.active{
+  color: #34a213;
+}
